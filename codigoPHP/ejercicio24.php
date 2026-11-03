@@ -158,7 +158,7 @@
                 // Se comprueba que la fecha sea obligatoria y no sea futura.
                 $aErrores['fechaDeNacimiento'] = validacionFormularios::validarFecha(
                     $_REQUEST['fechaDeNacimiento'] ?? '',
-                    date('d/m/Y'),
+                    date('Y-m-d'),
                     '01/01/1900',
                     1
                 );
