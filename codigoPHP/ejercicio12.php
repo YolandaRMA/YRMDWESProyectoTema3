@@ -11,6 +11,7 @@
         </header>
         <main>
             <?php
+            //mejorar con $globals
             // Guardamos las variables superglobales en un array
             $aVariablesSuperglobales = [
                 '$_SERVER' => $_SERVER,
