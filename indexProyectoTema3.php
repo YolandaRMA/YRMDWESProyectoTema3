@@ -204,15 +204,15 @@
                     <tr>
                         <td>25</td>
                         <td>Plantilla para crear formularios</td>
-                        <td><a href="codigoPHP/ejercicio25.php">Ejecutar</a></td>
-                        <td><a href="mostrarcodigo/muestraEjercicio25.php">Ver</a></td>
+<!--                        <td><a href="codigoPHP/ejercicio25.php">Ejecutar</a></td>
+                        <td><a href="mostrarcodigo/muestraEjercicio25.php">Ver</a></td>-->
                     </tr>
 
                     <tr>
                         <td>26</td>
                         <td>Formulario de temperatura y presión atmosférica</td>
-                        <td><a href="codigoPHP/ejercicio26.php">Ejecutar</a></td>
-                        <td><a href="mostrarcodigo/muestraEjercicio026.php">Ver</a></td>
+<!--                        <td><a href="codigoPHP/ejercicio26.php">Ejecutar</a></td>
+                        <td><a href="mostrarcodigo/muestraEjercicio026.php">Ver</a></td>-->
                     </tr>
                 </tbody>
             </table>
