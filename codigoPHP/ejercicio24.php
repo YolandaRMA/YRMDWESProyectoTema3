@@ -115,10 +115,10 @@
     </head>
 
     <body>
-            <header>
-                <h1>Formulario de datos personales</h1>
-                <p>Introduzca los datos solicitados.</p>
-            </header>
+        <header>
+            <h1>Formulario de datos personales</h1>
+            <p>Introduzca los datos solicitados.</p>
+        </header>
         <main>
             <?php
             // Se carga la librería que contiene las funciones de validación.
@@ -149,41 +149,41 @@
 
                 // Se comprueba que el nombre sea obligatorio y alfabético.
                 $aErrores['nombre'] = validacionFormularios::comprobarAlfabetico(
-                    $_REQUEST['nombre'] ?? '',
-                    100,
-                    1,
-                    1
+                        $_REQUEST['nombre'] ?? '',
+                        100,
+                        1,
+                        1
                 );
 
                 // Se comprueba que la fecha sea obligatoria y no sea futura.
                 $aErrores['fechaDeNacimiento'] = validacionFormularios::validarFecha(
-                    $_REQUEST['fechaDeNacimiento'] ?? '',
-                    date('Y-m-d'),
-                    '01/01/1900',
-                    1
+                        $_REQUEST['fechaDeNacimiento'] ?? '',
+                        date('Y-m-d'),
+                        '1900-01-01',
+                        1
                 );
 
                 // Se comprueba que el sueldo sea obligatorio y no sea negativo.
                 $aErrores['sueldo'] = validacionFormularios::comprobarFloatMonetarioES(
-                    $_REQUEST['sueldo'] ?? '',
-                    PHP_FLOAT_MAX,
-                    0,
-                    1
+                        $_REQUEST['sueldo'] ?? '',
+                        PHP_FLOAT_MAX,
+                        0,
+                        1
                 );
 
                 // Se comprueba que el sexo corresponda a una opción permitida.
                 $aErrores['sexo'] = in_array(
-                    $_REQUEST['sexo'] ?? '',
-                    ['F', 'M', 'N'],
-                    true
-                ) ? null : 'Debe seleccionar una opción.';
+                                $_REQUEST['sexo'] ?? '',
+                                ['F', 'M', 'N'],
+                                true
+                        ) ? null : 'Debe seleccionar una opción.';
 
                 // Se valida la profesión solo cuando se ha escrito.
                 $aErrores['profesion'] = validacionFormularios::comprobarAlfabetico(
-                    $_REQUEST['profesion'] ?? '',
-                    100,
-                    1,
-                    0
+                        $_REQUEST['profesion'] ?? '',
+                        100,
+                        1,
+                        0
                 );
 
                 // Se considera válida la entrada hasta encontrar un error.
@@ -208,12 +208,12 @@
             }
             ?>
 
-            
+
 
             <?php
             // Si los datos no son válidos, se muestra el formulario.
             if (!$entradaOK) {
-            ?>
+                ?>
                 <form action="<?php echo htmlspecialchars($_SERVER['PHP_SELF'], ENT_QUOTES, 'UTF-8'); ?>" method="post">
 
                     <div class="campo">
@@ -227,7 +227,7 @@
                             class="obligatorio"
                             value="<?php echo htmlspecialchars(empty($aErrores['nombre']) ? ($_REQUEST['nombre'] ?? '') : '', ENT_QUOTES, 'UTF-8'); ?>"
                             required
-                        >
+                            >
 
                         <?php
                         // Se muestra el mensaje de error del nombre.
@@ -248,7 +248,7 @@
                             class="obligatorio"
                             value="<?php echo htmlspecialchars(empty($aErrores['fechaDeNacimiento']) ? ($_REQUEST['fechaDeNacimiento'] ?? '') : '', ENT_QUOTES, 'UTF-8'); ?>"
                             required
-                        >
+                            >
 
                         <?php
                         // Se muestra el mensaje de error de la fecha.
@@ -270,7 +270,7 @@
                             placeholder="Ejemplo: 1250,50"
                             value="<?php echo htmlspecialchars(empty($aErrores['sueldo']) ? ($_REQUEST['sueldo'] ?? '') : '', ENT_QUOTES, 'UTF-8'); ?>"
                             required
-                        >
+                            >
 
                         <?php
                         // Se muestra el mensaje de error del sueldo.
@@ -309,7 +309,7 @@
                             name="profesion"
                             class="opcional"
                             value="<?php echo htmlspecialchars(empty($aErrores['profesion']) ? ($_REQUEST['profesion'] ?? '') : '', ENT_QUOTES, 'UTF-8'); ?>"
-                        >
+                            >
 
                         <?php
                         // Se muestra el mensaje de error de la profesión.
@@ -330,17 +330,17 @@
                             class="bloqueado"
                             value="España"
                             readonly
-                        >
+                            >
                     </div>
 
                     <!-- Se envían los datos para validarlos en PHP. -->
                     <button type="submit" name="enviar">Enviar</button>
                 </form>
 
-            <?php
-            // Si los datos son válidos, se muestran los resultados.
+                <?php
+                // Si los datos son válidos, se muestran los resultados.
             } else {
-            ?>
+                ?>
                 <section class="resultado">
                     <h2>Datos introducidos</h2>
 
@@ -372,7 +372,7 @@
                     echo '<p><strong>País:</strong> España</p>';
                     ?>
                 </section>
-            <?php
+                <?php
             }
             ?>
         </main>
