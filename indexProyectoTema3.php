@@ -135,7 +135,7 @@
                         <td>15</td>
                         <td>Array asociativo de sueldos semanales</td>
                         <td><a href="codigoPHP/ejercicio15.php">Ejecutar</a></td>
-                        <td><a href="mostrarcodigo/muestraEjercicio015.php">Ver</a></td>
+                        <td><a href="mostrarcodigo/muestraEjercicio15.php">Ver</a></td>
                     </tr>
 
                     <tr>
